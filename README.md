@@ -1,4 +1,5 @@
 [NBSC IGP online Tracker]
+
 About: NBSC IGP Online Checker is a front-end web application prototype designed to allow NBSC students to remotely check the availability, sizes, and prices of school merchandise before visiting the physical Income Generation Project (IGP) office 
 
 
